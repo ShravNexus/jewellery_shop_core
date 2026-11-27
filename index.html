@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1a1612">
+  <meta name="description" content="Lumièra — fine jewellery that celebrates every moment. Explore necklaces, rings, earrings, bracelets and watches.">
+  <title>Lumièra | More Than Jewelry</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 40'%3E%3Cpath d='M32 6c-5 6-5 14 0 22 5-8 5-16 0-22z' fill='%23c9a063'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <link href="css/footer.css" rel="stylesheet">
+  <link href="css/home.css" rel="stylesheet">
+</head>
+<body data-page="home" data-title="Home">
+
+  <div id="preloader"><div class="pl-inner"><svg viewBox="0 0 64 40"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M32 6c-5 6-5 14 0 22 5-8 5-16 0-22z"/><path d="M31 27c-7-2-12-8-13-15 7 1 12 6 13 15z"/><path d="M33 27c7-2 12-8 13-15-7 1-12 6-13 15z"/><path d="M30 29c-8 1-15-2-19-7 6-1 13 1 19 7z"/><path d="M34 29c8 1 15-2 19-7-6-1-13 1-19 7z"/></g></svg><div class="pl-name">LUMIÈRA</div><div class="pl-bar"></div></div></div>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg"><img src="assets/img/1454184.jpg" alt="Woman wearing a gemstone pendant necklace"></div>
+      <div class="container-xl">
+        <div class="hero-content">
+          <h1><span class="line"><span>Timeless Beauty</span></span><span class="line"><span>For Your Story</span></span></h1>
+          <p class="hero-sub">Jewellery that celebrates every moment, from everyday elegance to life's biggest milestones.</p>
+          <a href="collections.html" class="btn-gold">Explore the New Collection <i class="bi bi-arrow-right"></i></a>
+          <div class="hero-feats">
+            <div><i class="bi bi-gem"></i><span>Elegant Designs</span></div>
+            <div><i class="bi bi-flower2"></i><span>Ethically Sourced</span></div>
+            <div><i class="bi bi-check-circle"></i><span>Made to Last</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-script">Every<br>Moment<br>&nbsp;&nbsp;Shines <i class="bi bi-heart"></i></div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="cats-wrap">
+      <div class="container-xl"><div class="cats" id="homeCats"></div></div>
+    </section>
+
+    <!-- PROMO BANNERS -->
+    <section class="section-sm pt-2 pt-lg-3">
+      <div class="container-xl">
+        <div class="promo-grid">
+          <a href="collections.html#signature" class="promo promo-dark" data-anim="fade-left">
+            <div class="promo-img" data-parallax><img src="assets/img/9808463.jpg" alt="Signature gold necklace" style="object-position: 70% 50%"></div>
+            <div class="promo-body">
+              <span class="eyebrow">The Signature Collection</span>
+              <h2>Crafted<br>for a Brighter<br>Tomorrow</h2>
+              <span class="btn-gold">Explore Collection <i class="bi bi-arrow-right"></i></span>
+            </div>
+          </a>
+          <a href="collections.html#wedding" class="promo promo-pink" data-anim="fade-right">
+            <div class="promo-img" data-parallax><img src="assets/img/916344.jpg" alt="Wedding rings" style="object-position: 70% 40%"></div>
+            <div class="promo-body">
+              <div class="love">LOVE<br>LIVES<br>FOREVER</div>
+              <h3>Wedding &amp;<br>Engagement</h3>
+              <span class="btn-pink">Discover More <i class="bi bi-arrow-right"></i></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEW ARRIVALS -->
+    <section class="section-sm pt-3">
+      <div class="container-xl">
+        <div class="shop-row">
+          <div>
+            <div class="sec-head">
+              <div><h2 class="sec-title">New Arrivals</h2><p class="sec-sub">Fresh designs for your next favourite piece.</p></div>
+              <a href="collections.html" class="view-all">View All <i class="bi bi-arrow-right"></i></a>
+            </div>
+            <div class="p-row" id="newArrivals"></div>
+          </div>
+          <a href="offers.html" class="side-card side-offer" data-anim="zoom">
+            <div class="sc-img" data-parallax><img src="assets/img/749344.jpg" alt="Gift box" style="object-position: 80% center"></div>
+            <span class="eyebrow">Limited Time Offer</span>
+            <div class="big">20% OFF</div>
+            <p>On Selected Items</p>
+            <span class="btn-dark-lum">View Offers <i class="bi bi-arrow-right"></i></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE RIBBON -->
+    <section class="ribbon" aria-hidden="true">
+      <div class="ribbon-track">
+        <span>Hallmarked Gold</span><i class="bi bi-diamond-fill"></i><span>Certified Diamonds</span><i class="bi bi-diamond-fill"></i><span>Kundan &amp; Polki</span><i class="bi bi-diamond-fill"></i><span>South Sea Pearls</span><i class="bi bi-diamond-fill"></i><span>Lifetime Exchange</span><i class="bi bi-diamond-fill"></i><span>Handcrafted in Jaipur</span><i class="bi bi-diamond-fill"></i>
+        <span>Hallmarked Gold</span><i class="bi bi-diamond-fill"></i><span>Certified Diamonds</span><i class="bi bi-diamond-fill"></i><span>Kundan &amp; Polki</span><i class="bi bi-diamond-fill"></i><span>South Sea Pearls</span><i class="bi bi-diamond-fill"></i><span>Lifetime Exchange</span><i class="bi bi-diamond-fill"></i><span>Handcrafted in Jaipur</span><i class="bi bi-diamond-fill"></i>
+      </div>
+    </section>
+
+    <!-- SHOP THE LOOK -->
+    <section class="section look-sec">
+      <div class="container-xl">
+        <div class="center-head">
+          <span class="eyebrow">Styled by Lumièra</span>
+          <h2 class="sec-title">Shop the Look</h2>
+          <p class="sec-sub">Tap the sparkle points to discover every piece in the look.</p>
+        </div>
+        <div class="look-grid">
+          <div class="look-img" data-anim="fade-left">
+            <div class="li-frame">
+              <img src="assets/img/17298688.jpg" alt="Model wearing an emerald Kundan choker and matching earrings" loading="lazy">
+              <button class="hotspot" style="left:37%;top:13%" data-look="1" aria-label="Earrings in this look"><span class="hs-dot"></span></button>
+              <button class="hotspot" style="left:66%;top:50%" data-look="0" aria-label="Necklace in this look"><span class="hs-dot"></span></button>
+            </div>
+            <div class="look-badge"><i class="bi bi-camera"></i> The Emerald Edit</div>
+          </div>
+          <div class="look-info" data-anim="fade-right">
+            <span class="eyebrow">Look 01 · Festive</span>
+            <h3>Regal Kundan,<br>Modern Grace</h3>
+            <p>Emerald hearts set in hand-cut Kundan, finished with a whisper of pearls — a look made for celebrations that deserve to be remembered.</p>
+            <div class="look-list" id="lookList"></div>
+            <div class="look-foot">
+              <div><small>Complete look</small><b id="lookTotal"></b></div>
+              <a id="lookEnquire" class="btn-dark-lum" target="_blank" rel="noopener" href="#"><i class="bi bi-whatsapp"></i> Enquire for this Look</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEST SELLERS -->
+    <section class="section-sm pt-2">
+      <div class="container-xl">
+        <div class="shop-row">
+          <div>
+            <div class="sec-head">
+              <div><h2 class="sec-title">Best Sellers</h2><p class="sec-sub">Loved by thousands, for a reason.</p></div>
+              <a href="collections.html#signature" class="view-all">View All <i class="bi bi-arrow-right"></i></a>
+            </div>
+            <div class="p-row" id="bestSellers"></div>
+          </div>
+          <a href="gifts.html" class="side-card side-you" data-anim="zoom">
+            <div class="sc-img" data-parallax><img src="assets/img/5467102.jpg" alt="Gift with gold ribbon" style="object-position: 70% center"></div>
+            <h3>Just For You</h3>
+            <p>Personalised picks<br>for your unique style.</p>
+            <span class="btn-gold">See Recommendations <i class="bi bi-arrow-right"></i></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRENDING NOW -->
+    <section class="section trend-sec">
+      <div class="container-xl">
+        <div class="trend-head">
+          <div>
+            <span class="eyebrow">Most loved this week</span>
+            <h2 class="sec-title">Trending Now</h2>
+          </div>
+          <div class="trend-tabs" id="trendTabs" role="tablist">
+            <button class="active" data-cat="necklaces"><i class="bi bi-gem"></i> Necklaces</button>
+            <button data-cat="rings"><i class="bi bi-circle"></i> Rings</button>
+            <button data-cat="earrings"><i class="bi bi-stars"></i> Earrings</button>
+            <button data-cat="bracelets"><i class="bi bi-infinity"></i> Bracelets</button>
+            <button data-cat="watches"><i class="bi bi-smartwatch"></i> Watches</button>
+          </div>
+        </div>
+        <div class="p-row" id="trendRow"></div>
+        <div class="text-center mt-4"><a href="necklaces.html" id="trendMore" class="btn-outline-dark-lum"><span>View all Necklaces</span> <i class="bi bi-arrow-right"></i></a></div>
+      </div>
+    </section>
+
+    <!-- OUR STORY / CRAFT -->
+    <section class="section story-home">
+      <div class="container-xl">
+        <div class="sh-grid">
+          <div class="sh-imgs" data-anim="fade-left">
+            <div class="sh-main" data-parallax><img src="assets/img/20858959.jpg" alt="Lumièra boutique display" loading="lazy"></div>
+            <div class="sh-small"><img src="assets/img/9509032.jpg" alt="Model wearing gold collar necklace" loading="lazy"></div>
+            <div class="sh-seal">
+              <svg viewBox="0 0 120 120" aria-hidden="true"><defs><path id="sealPath" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text><textPath href="#sealPath">HANDCRAFTED · SINCE 1998 · LUMIÈRA · </textPath></text></svg>
+              <b>27</b><small>Years</small>
+            </div>
+          </div>
+          <div class="sh-txt" data-anim="fade-right">
+            <span class="eyebrow">Our Heritage</span>
+            <h2>Crafted by Hand,<br>Cherished for Generations</h2>
+            <p>Born in a small Jaipur atelier in 1998, Lumièra blends centuries-old Kundan and filigree techniques with modern design — so every piece is as meaningful as the moment it celebrates.</p>
+            <ul class="sh-feats">
+              <li><i class="bi bi-gem"></i><div><b>Master Karigars</b><span>320+ artisans, up to 200 hours per piece</span></div></li>
+              <li><i class="bi bi-flower2"></i><div><b>Ethically Sourced</b><span>Conflict-free diamonds &amp; recycled gold</span></div></li>
+              <li><i class="bi bi-award"></i><div><b>Certified Purity</b><span>BIS hallmarked, IGI/GIA certified stones</span></div></li>
+            </ul>
+            <div class="sh-stats">
+              <div><b data-count="150000" data-suffix="+">0</b><span>Happy Customers</span></div>
+              <div><b data-count="24">0</b><span>Boutiques</span></div>
+              <div><b data-count="5000" data-suffix="+">0</b><span>Unique Designs</span></div>
+            </div>
+            <a href="about.html" class="btn-gold">Discover Our Story <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST BAR -->
+    <section class="trust mt-3 mt-lg-4">
+      <div class="container-xl">
+        <div class="trust-grid">
+          <div class="trust-item"><i class="bi bi-shield-check"></i><div><b>100% Authentic</b><span>Certified Jewellery</span></div></div>
+          <div class="trust-item"><i class="bi bi-truck"></i><div><b>Insured Delivery</b><span>Across India</span></div></div>
+          <div class="trust-item"><i class="bi bi-arrow-repeat"></i><div><b>Lifetime Exchange</b><span>Hassle Free</span></div></div>
+          <div class="trust-item"><i class="bi bi-gem"></i><div><b>BIS Hallmarked</b><span>Purity Guaranteed</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- #LUMIERA MOMENTS -->
+    <section class="section moments pb-0">
+      <div class="container-xl">
+        <div class="sec-head">
+          <div><span class="eyebrow">#LumieraMoments</span><h2 class="sec-title">Worn &amp; Loved by You</h2><p class="sec-sub">Tag <b>@lumiera.jewels</b> to be featured in our gallery.</p></div>
+          <a href="#" class="view-all"><i class="bi bi-instagram"></i> Follow Us</a>
+        </div>
+        <div class="m-grid">
+          <a href="#" class="m-tile m-big" data-anim-card><img src="assets/img/6604737.jpg" alt="Layered gold necklace" loading="lazy"><span><i class="bi bi-instagram"></i>@priya.styles</span></a>
+          <a href="#" class="m-tile" data-anim-card><img src="assets/img/9649265.jpg" alt="Gold hoops" loading="lazy"><span><i class="bi bi-instagram"></i>@meera_k</span></a>
+          <a href="#" class="m-tile" data-anim-card><img src="assets/img/16274920.jpg" alt="Men's bracelet" loading="lazy"><span><i class="bi bi-instagram"></i>@arjun.wears</span></a>
+          <a href="#" class="m-tile" data-anim-card><img src="assets/img/9421389.jpg" alt="Pearl necklace" loading="lazy"><span><i class="bi bi-instagram"></i>@ananya.r</span></a>
+          <a href="#" class="m-tile" data-anim-card><img src="assets/img/6467618.jpg" alt="Gold necklace with blazer" loading="lazy"><span><i class="bi bi-instagram"></i>@sana.style</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section">
+      <div class="container-xl">
+        <div class="center-head">
+          <h2 class="sec-title">What Our Customers Say</h2>
+          <p class="sec-sub">Real stories. Genuine love.</p>
+        </div>
+        <div class="t-grid" id="testimonials"></div>
+      </div>
+    </section>
+
+    <!-- APPOINTMENT CTA -->
+    <section class="section pt-0">
+      <div class="container-xl">
+        <div class="appt" data-anim="zoom">
+          <div class="appt-bg" data-parallax><img src="assets/img/230289.jpg" alt="Gold wedding bands" loading="lazy"></div>
+          <div class="appt-body">
+            <span class="eyebrow">Private Styling Session</span>
+            <h2>Visit Our Boutique,<br>Find Your Forever Piece</h2>
+            <p>Book a one-on-one appointment with our stylists — try on, customise and discover pieces made just for you.</p>
+            <div class="appt-btns">
+              <a href="contact.html#enquiry" class="btn-gold"><i class="bi bi-calendar-heart"></i> Book Appointment</a>
+              <a href="https://wa.me/919999999999" target="_blank" rel="noopener" class="btn-ghost-light"><i class="bi bi-whatsapp"></i> Chat on WhatsApp</a>
+            </div>
+            <div class="appt-cities"><i class="bi bi-geo-alt"></i> Mumbai <span></span> Delhi <span></span> Jaipur <span></span> Bengaluru</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
